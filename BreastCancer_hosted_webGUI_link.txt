@@ -1,0 +1,44 @@
+======================================================
+  BREAST CANCER PREDICTION PROJECT SUBMISSION
+======================================================
+
+Name: [Please enter your name]
+
+Matric Number: [Please enter your matric number]
+
+Machine Learning Algorithm Used: 
+Neural Network (PyTorch)
+- Architecture: 3-layer fully connected network (2 → 16 → 8 → 1)
+- Activation Functions: ReLU + Sigmoid
+- Loss Function: Binary Cross-Entropy (BCELoss)
+- Optimizer: Adam (lr=0.01)
+- Task: Binary Classification (Benign vs Malignant)
+
+Features Used:
+1. radius_mean (feature 0)
+2. texture_mean (feature 1)
+3. perimeter_mean (feature 2)
+4. area_mean (feature 3)
+5. smoothness_mean (feature 4)
+
+Model Persistence Method Used: 
+PyTorch (.pth format) + Pickle (scaler.pkl)
+
+Live URL of the Hosted Application: 
+[Please provide the URL where your app is hosted]
+Example: https://breast-cancer-prediction-yourname.streamlit.app/
+
+GitHub Repository Link: 
+[Please provide your GitHub repository URL]
+Example: https://github.com/username/breast-cancer-prediction
+
+======================================================
+Submission Notes:
+- Ensure the Live URL is publicly accessible
+- The GitHub repository should contain all source code
+- Model is saved as model.pth
+- Scaler is saved as scaler.pkl
+- Submission Deadline: Friday, January 22, 2026 (11:59 PM)
+- Upload to: /BreastCancer_Project_yourName_matricNo/
+- For educational purposes only - NOT a medical diagnostic tool
+======================================================
